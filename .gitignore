@@ -29,3 +29,4 @@ env/
 traces/
 *.jsonl
 !examples/*.jsonl
+!evals/golden_moderation_30.jsonl
