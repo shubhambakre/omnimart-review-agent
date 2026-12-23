@@ -12,7 +12,6 @@ from typing import Any
 import httpx
 from pydantic import BaseModel, ConfigDict, Field
 
-
 # ---------- Response models (mirror omnimart-ratings-reviews/internal/domain) ----------
 
 

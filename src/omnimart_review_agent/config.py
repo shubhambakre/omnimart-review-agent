@@ -11,11 +11,13 @@ class Settings(BaseSettings):
 
     gateway_base_url: str | None = None
     gateway_api_key: str | None = None
+    model_name: str = Field(default="gemini-2.5-flash")
+    fallback_model_name: str = Field(default="gpt-4.1-mini")
+    demo_mock_mode: bool = Field(default=True)
 
-    anthropic_api_key: str | None = None
-    anthropic_planner_model: str = "claude-sonnet-4-6"
-    anthropic_critic_model: str = "claude-opus-4-7"
-    anthropic_tool_model: str = "claude-haiku-4-5-20251001"
+    google_api_key: str | None = None
+    gcp_project_id: str | None = None
+    bq_dataset_id: str | None = None
 
 
 def load_settings() -> Settings:

@@ -1,0 +1,12 @@
+# Deterministic zero-API-key capstone demo container.
+# Run: docker compose -f demo/docker-compose.yml up --build
+services:
+  omnimart-triage-demo:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    environment:
+      DEMO_MOCK_MODE: "${DEMO_MOCK_MODE:-true}"
+      MODEL_NAME: "${MODEL_NAME:-gemini-2.5-flash}"
+      FALLBACK_MODEL_NAME: "${FALLBACK_MODEL_NAME:-gpt-4.1-mini}"
+    command: ["python", "demo/run_demo.py"]
